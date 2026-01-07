@@ -1,0 +1,15 @@
+{
+  "id": "prasanthcoder/regionsense-training",
+  "title": "RegionSense Training",
+  "code_file": "kaggle_train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohammedjaveed/loveda-dataset"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}
