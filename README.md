@@ -1,4 +1,4 @@
-RegionSense
+  🧠 RegionSense
 
 Semantic Segmentation of Satellite Imagery using Deep Learning
 
@@ -113,5 +113,5 @@ Deploy as a cloud web application
 👤 Author
 
 Prasanth K
-Final Year B.Tech – Computer Science
-Aspiring Software / ML Engineer
+Final Year B.E – Computer Science
+Aspiring Software Engineer
